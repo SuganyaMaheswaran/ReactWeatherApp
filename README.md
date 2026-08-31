@@ -4,8 +4,8 @@ A small React weather application that shows the current conditions for a search
 
 ## Live Demo and Repository
 
-- Live demo: [Add live demo URL]
-- GitHub repository: [Add GitHub repository URL]
+- Live demo: https://react-weather-app-suganya1990.vercel.app/
+- GitHub repository: https://github.com/SuganyaMaheswaran/ReactWeatherApp
 
 ## Overview
 
@@ -36,7 +36,7 @@ This app helps users quickly check current weather information without leaving t
 1. Clone the repository:
 
 ```bash
-git clone [Add GitHub repository URL]
+git clone https://github.com/SuganyaMaheswaran/ReactWeatherApp.git
 cd ReactWeatherApp
 ```
 
@@ -70,9 +70,7 @@ npm test -- --watch=false
 
 ## Author
 
-**Your Name**
+**Suganya Maheswaran**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourusername
-
-Replace the placeholder links above with your actual profile URLs before publishing the project.
+- GitHub: https://github.com/SuganyaMaheswaran
+- LinkedIn: [Add LinkedIn profile URL]
