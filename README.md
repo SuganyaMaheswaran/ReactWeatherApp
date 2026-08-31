@@ -1,3 +1,74 @@
+# React Weather App
+
+A small Create React App project that displays weather information (client-side). This repository contains the source, instructions to run locally, and a Docker setup to build a production image served by Nginx.
+
+## Features
+- Simple weather UI (components under `src/components`)
+- Development server via `npm start`
+- Production build served by Nginx in a Docker container
+
+## Prerequisites
+- Node.js 16+ and npm
+- Docker (optional, for container builds)
+
+## Local development
+
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Run the dev server (hot-reload)
+
+```bash
+npm start
+```
+
+The app will open at `http://localhost:3000` by default.
+
+## Run tests
+
+```bash
+npm test
+```
+
+## Build for production
+
+```bash
+npm run build
+```
+
+This creates an optimized production build in the `build/` directory.
+
+## Docker
+
+This repository includes a multi-stage `Dockerfile` that builds the app and serves the static files with Nginx.
+
+Build the image:
+
+```bash
+docker build -t react-weather-app .
+```
+
+Run the container (maps port 80 in container to host port 3000):
+
+```bash
+docker run --rm -p 3000:80 react-weather-app
+```
+
+Then open `http://localhost:3000` in your browser.
+
+## Files of interest
+- Source: `src/`
+- App entry: `src/index.js`
+- Main component: `src/App.js`
+- Components: `src/components/`
+
+## Notes
+- If your project requires environment variables for a weather API key, do not commit `.env` to version control. When using Docker, provide runtime environment variables or bake them into a build-time step according to your security requirements.
+
+If you want, I can also build the Docker image locally and verify it runs—would you like me to do that?
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
