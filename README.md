@@ -1,139 +1,78 @@
-# React Weather App
+﻿# Weather Finder
 
-A small Create React App project that displays weather information (client-side). This repository contains the source, instructions to run locally, and a Docker setup to build a production image served by Nginx.
+A small React weather application that shows the current conditions for a searched city or the user's current location using the OpenWeather API.
+
+## Live Demo and Repository
+
+- Live demo: [Add live demo URL]
+- GitHub repository: [Add GitHub repository URL]
+
+## Overview
+
+This app helps users quickly check current weather information without leaving the page. It supports both manual city search and automatic location detection, making it easy to get weather details for a place you are visiting or for your current area.
 
 ## Features
-- Simple weather UI (components under `src/components`)
-- Development server via `npm start`
-- Production build served by Nginx in a Docker container
 
-## Prerequisites
-- Node.js 16+ and npm
-- Docker (optional, for container builds)
+- Search for current weather by entering a city and country
+- Automatically detect the user's current location when the app loads using the browser's Geolocation API
+- Display current temperature, humidity, and weather description
+- Show a clear error message when the entered values are invalid
+- Use a simple Bootstrap-based layout for quick readability
 
-## Local development
+## Tech Stack
 
-1. Install dependencies
+- React 16.13.1
+- React DOM 16.13.1
+- Create React App 3.4.1
+- Bootstrap 3.3.7
+- OpenWeather API (current weather endpoint)
+- Browser Geolocation API (`navigator.geolocation`)
+- Testing Library: `@testing-library/react` 9.5.0, `@testing-library/jest-dom` 4.2.4, `@testing-library/user-event` 7.2.1
+
+> Note: The project also includes `react-geolocated` and `react-native-geolocation-service` in `package.json`, but the app source currently uses the browser's native Geolocation API directly rather than those libraries.
+
+## Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone [Add GitHub repository URL]
+cd ReactWeatherApp
+```
+
+2. Install dependencies:
 
 ```bash
 npm install
 ```
 
-2. Run the dev server (hot-reload)
+3. Start the development server:
 
 ```bash
 npm start
 ```
 
-The app will open at `http://localhost:3000` by default.
+The app will run in development mode at http://localhost:3000.
 
-## Run tests
+## Build and Test
 
-```bash
-npm test
-```
-
-## Build for production
+Build for production:
 
 ```bash
 npm run build
 ```
 
-This creates an optimized production build in the `build/` directory.
-
-## Docker
-
-This repository includes a multi-stage `Dockerfile` that builds the app and serves the static files with Nginx.
-
-Build the image:
+Run the test suite:
 
 ```bash
-docker build -t react-weather-app .
+npm test -- --watch=false
 ```
 
-Run the container (maps port 80 in container to host port 3000):
+## Author
 
-```bash
-docker run --rm -p 3000:80 react-weather-app
-```
+**Your Name**
 
-Then open `http://localhost:3000` in your browser.
+- GitHub: https://github.com/yourusername
+- LinkedIn: https://linkedin.com/in/yourusername
 
-## Files of interest
-- Source: `src/`
-- App entry: `src/index.js`
-- Main component: `src/App.js`
-- Components: `src/components/`
-
-## Notes
-- If your project requires environment variables for a weather API key, do not commit `.env` to version control. When using Docker, provide runtime environment variables or bake them into a build-time step according to your security requirements.
-
-If you want, I can also build the Docker image locally and verify it runs—would you like me to do that?
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
-## Available Scripts
-
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-The page will reload if you make edits.<br />
-You will also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.<br />
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.<br />
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/code-splitting
-
-### Analyzing the Bundle Size
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
-
-### Making a Progressive Web App
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
-
-### Advanced Configuration
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/advanced-configuration
-
-### Deployment
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
-
-### `npm run build` fails to minify
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+Replace the placeholder links above with your actual profile URLs before publishing the project.
