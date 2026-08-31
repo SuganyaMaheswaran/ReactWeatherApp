@@ -73,4 +73,4 @@ npm test -- --watch=false
 **Suganya Maheswaran**
 
 - GitHub: https://github.com/SuganyaMaheswaran
-- LinkedIn: [Add LinkedIn profile URL]
+- LinkedIn: https://www.linkedin.com/in/suganyaaa/
